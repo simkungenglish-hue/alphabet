@@ -33,6 +33,12 @@ h1{margin:0;font-family:Jua,"Noto Sans KR",sans-serif;font-size:34px;color:var(-
 .navs{display:flex;justify-content:space-between;width:100%;max-width:420px;gap:8px}
 .nav{flex:1;text-align:center;text-decoration:none;background:#fff;border:2px solid #eadfe3;border-radius:14px;padding:10px 0;font-weight:900;color:var(--fg);font-family:Andika,"Noto Sans KR",sans-serif}
 .nav.home{font-family:"Noto Sans KR",sans-serif}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;max-width:440px}
-.cell{background:#fff;border:3px solid var(--c);border-radius:18px;text-decoration:none;color:var(--fg);display:flex;flex-direction:column;align-items:center;padding:8px 4px 10px;gap:2px}
-.cell b{font-size:30px;color:var(--c);line-height:1}.cell img{width:72px;height:72px;object-fit:contain}.cell span{font-size:15px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;width:100%;max-width:440px}
+.cell{background:#fff;border:3px solid var(--c);border-radius:18px;color:var(--fg);display:flex;flex-direction:column;align-items:center;padding:7px 3px 8px;gap:1px;transition:transform .12s}
+.cell b{font-size:29px;line-height:1;color:#3a3135;font-weight:700}.cell b span{color:var(--c);margin-right:3px}
+.cell img{width:70px;height:70px;object-fit:contain}.cell .wd{font-size:15px;font-weight:700}.cell .sd{font-size:12px;font-weight:900;color:var(--c)}
+.cell.now{transform:scale(1.06);box-shadow:0 0 0 4px var(--c);background:color-mix(in srgb,var(--c) 10%,#fff)}
+.now-box{position:sticky;top:6px;z-index:5;width:100%;max-width:440px;background:#3a3135;color:#fff;border-radius:16px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:16px;font-weight:700;min-height:48px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.now-box b{font-size:22px;margin-right:6px}.now-box .en{font-size:19px}
+.now-box button{border:0;background:#ff5d8f;color:#fff;border-radius:12px;padding:7px 12px;font-weight:900;font-size:14px;flex:none}
+.now-box em{font-style:normal;color:#ffd84d;font-size:14px;margin-left:4px}
